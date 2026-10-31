@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+### Open Source Contributions
+[![Contributor](https://img.shields.io/badge/25%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://github.com/search?q=org:kestra-io+author:diyaavirmani+is:pr+is:merged&type=pullrequests)
+
 <!--
 **diyaavirmani/diyaavirmani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

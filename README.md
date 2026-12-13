@@ -1,19 +1,10 @@
-## Hi there 👋
+<div align="center">
+  <a href="https://commit-history.com/diyaavirmani">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/diyaavirmani?theme=dark" />
+      <img alt="diyaavirmani's commit history" src="https://commit-history.com/embed/diyaavirmani" />
+    </picture>
+  </a>
+</div>
 
-### Open Source Contributions
-[![Contributor](https://img.shields.io/badge/25%20PRs%20MERGED-KESTRA-1F232C?style=for-the-badge&logo=github&logoColor=200062&labelColor=CDC5FF)](https://github.com/search?q=org:kestra-io+author:diyaavirmani+is:pr+is:merged&type=pullrequests)
-
-<!--
-**diyaavirmani/diyaavirmani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### This is Diya 👋

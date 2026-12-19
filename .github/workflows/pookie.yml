@@ -1,0 +1,44 @@
+name: Feed Tiny Pookie
+
+# Redraws pookie.svg from the contribution calendar a few times a day.
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/pookie/template.svg"
+      - ".github/pookie/generate.mjs"
+      - ".github/workflows/pookie.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pookie
+  cancel-in-progress: false
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Draw the card
+        run: node .github/pookie/generate.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save it when the stats changed
+        run: |
+          if git diff --quiet -- pookie.svg; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pookie.svg
+          git commit -m "Feed Tiny Pookie"
+          git push

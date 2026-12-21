@@ -9,7 +9,7 @@
 <text x="520" y="96" font-size="10.5" letter-spacing="1.8" fill="#ffc674">MOOD</text><text x="648" y="96" class="mood-nap" font-size="13.5" fill="#f3ebde">sleepy</text><text x="648" y="96" class="mood-up" font-size="13.5" fill="#f3ebde">happy</text>
 <text x="520" y="124" font-size="10.5" letter-spacing="1.8" fill="#ffc674">FED THIS WEEK</text><text x="648" y="124" font-size="13.5" fill="#f3ebde">143 contributions</text>
 <text x="520" y="152" font-size="10.5" letter-spacing="1.8" fill="#ffc674">STREAK</text><text x="648" y="152" font-size="13.5" fill="#f3ebde">10 days</text>
-<text x="520" y="180" font-size="10.5" letter-spacing="1.8" fill="#ffc674">AGE</text><text x="648" y="180" font-size="13.5" fill="#f3ebde">643 days</text>
+<text x="520" y="180" font-size="10.5" letter-spacing="1.8" fill="#ffc674">AGE</text><text x="648" y="180" font-size="13.5" fill="#f3ebde">644 days</text>
 <text x="520" y="208" font-size="10.5" letter-spacing="1.8" fill="#ffc674">LOVE</text><rect x="648" y="197" width="11" height="11" fill="#ffc674"/><rect x="663" y="197" width="11" height="11" fill="#ffc674"/><rect x="678" y="197" width="11" height="11" fill="#ffc674"/><rect x="693" y="197" width="11" height="11" fill="#ffc674"/><rect x="708" y="197" width="11" height="11" fill="#ffc674"/><rect x="723" y="197" width="11" height="11" fill="#ffc674"/><rect x="738" y="197" width="11" height="11" fill="#ffc674"/><rect x="753" y="197" width="11" height="11" fill="#ffc674"/><rect x="768" y="197" width="11" height="11" fill="#ffc674"/><rect x="783" y="197" width="11" height="11" fill="#ffc674"/>
 <text x="520" y="262" font-size="12" fill="#9fa9c9">it runs on my commits</text>
 <text x="520" y="281" font-size="12" fill="#9fa9c9">no commits, it naps</text>
